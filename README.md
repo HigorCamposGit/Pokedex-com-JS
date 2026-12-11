@@ -1,4 +1,4 @@
-# Pokédex com JavaScript — Desafio DIO
+# Construindo uma Pokédex com JavaScript
 
 Aplicação web responsiva de Pokédex desenvolvida como desafio de projeto da **DIO (Digital Innovation One)**, consumindo dados reais da **PokéAPI** (`pokeapi.co`) com carregamento paginado até os primeiros **151 Pokémon**.
 
